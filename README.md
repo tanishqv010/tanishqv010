@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/tanishqv010">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=620&lines=Building+low-latency+trading+systems+%40+Wells+Fargo;Teaching+machines+to+trade+with+Deep+RL+%F0%9F%93%88;LeetCode+Guardian+%E2%80%A2+Codeforces+Expert;ICPC+Asia+West+Regionalist+2025+%F0%9F%8F%86" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=620&lines=Building+trading+platforms+%40+Wells+Fargo;Teaching+machines+to+trade+with+Deep+RL+%F0%9F%93%88;LeetCode+Guardian+%E2%80%A2+Codeforces+Expert;ICPC+Asia+West+Regionalist+2025+%F0%9F%8F%86" alt="Typing intro" />
   </a>
 </p>
 
